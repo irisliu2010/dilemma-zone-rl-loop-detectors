@@ -1,0 +1,12 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+~$*
+
+# VISSIM temporary / generated files
+*.err
+*.inp0
+*.results/
+*.ani
+*.avi
+*.rsz
